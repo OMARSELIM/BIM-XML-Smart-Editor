@@ -1,0 +1,5 @@
+{
+  "name": "BIM XML Smart Editor",
+  "description": "A professional tool for BIM Managers to visualize, edit, and analyze XML files (Navisworks, Revit configs) with AI assistance.",
+  "requestFramePermissions": []
+}
